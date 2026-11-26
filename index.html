@@ -1,0 +1,695 @@
+<!doctype html>
+<html lang="zh-Hant" data-type="software" data-radius="sharp" data-ground="sage" data-buttons="solid" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>析訊誌：每日金融與科技重點摘要</title>
+<meta name="description" content="每天 07:00、12:00 與 21:00 定時更新，為國外金融、國內金融與科技情報各彙整 5 則重點並翻譯為繁體中文。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="析訊誌：每日金融與科技重點摘要">
+<meta property="og:description" content="每天 07:00、12:00 與 21:00 定時更新，三大類別各 5 則重點摘要，外文同步譯為繁體中文。">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#f8f8f8">
+<!-- <link rel="canonical" href="https://xixun.example/"> -->
+<meta name="site-kind" content="software">
+<meta name="page-type" content="software">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..700&family=Geist+Mono:wght@400..500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #f8f8f8; --p-surface: #eeeeee; --p-ink: #0a0a0a; --p-muted: #6a6a6a;
+  --p-accent: #1f6b3a; --p-accent-ink: #ffffff; --p-action: #1f6b3a; --p-action-ink: #ffffff;
+  --p-inv-bg: #0a0a0a; --p-inv-surface: #171717; --p-inv-ink: #f8f8f8; --p-inv-muted: #939393;
+  --p-inv-accent: #1f6b3a; --p-inv-accent-ink: #ffffff; --p-inv-action: #1f6b3a; --p-inv-action-ink: #ffffff;
+  --font-display: "Geist", system-ui, sans-serif;
+  --font-text: "Geist", system-ui, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --display-weight: 500;
+  --display-tracking: -0.035em;
+  --display-tracking-xl: -0.045em;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script src="assets/backgrounds/backgrounds.js"></script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/pinned-chapters/moment.js">
+<style>
+/* Hero collage visual & live briefing preview */
+.hero__art {
+  background:
+    radial-gradient(70% 60% at 18% 12%, color-mix(in oklab, var(--ground-surface) 80%, white), transparent 70%),
+    radial-gradient(60% 50% at 90% 100%, color-mix(in oklab, var(--ground-bg) 80%, var(--ground-accent)), transparent 70%),
+    var(--ground-bg);
+}
+.hero__art > .ly-piece--note { left: var(--s-6); bottom: var(--s-6); width: 296px; z-index: 2; }
+.hero__proof { font-size: var(--t-small); color: var(--muted); font-family: var(--font-mono); }
+
+.b-win {
+  background: #ffffff; color: #0a0a0a; border-radius: var(--r-md); overflow: hidden;
+  font: 400 13px/1.4 var(--font-text); text-align: left;
+  box-shadow: 0 0 0 1px rgb(0 0 0 / .08), 0 24px 60px -28px rgb(0 0 0 / .42);
+}
+.b-win__bar {
+  display: flex; align-items: center; gap: 10px; height: 38px; padding: 0 14px;
+  border-bottom: 1px solid rgb(0 0 0 / .08); font-size: 13px; color: #525252;
+  font-family: var(--font-mono);
+}
+.b-win__dots { display: flex; gap: 6px; }
+.b-win__dots i { width: 9px; height: 9px; border-radius: 50%; background: #d6d6d6; }
+.b-win__body { display: grid; grid-template-columns: 140px 1fr; min-height: 400px; }
+.b-side {
+  padding: 12px 10px; border-right: 1px solid rgb(0 0 0 / .08);
+  display: grid; align-content: start; gap: 4px; font-size: 13px; color: #525252;
+}
+.b-side > span { display: flex; align-items: center; gap: 8px; height: 30px; padding: 0 8px; border-radius: var(--r-sm); }
+.b-side > span.is-on { background: rgb(31 107 58 / .1); color: #1f6b3a; font-weight: 500; }
+.b-side__label { font-size: 13px; color: #6a6a6a; margin-top: 8px; height: 22px; }
+.b-main { padding: 14px 16px; padding-right: var(--ly-cut-room, 48px); display: grid; align-content: start; gap: 10px; min-width: 0; }
+.b-main__head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.b-main__head strong { font-size: 15px; font-weight: 500; color: #0a0a0a; }
+.b-pill { display: inline-flex; align-items: center; height: 24px; padding: 0 8px; border-radius: var(--r-sm); background: #e8f3ec; color: #1f6b3a; font-size: 13px; font-family: var(--font-mono); white-space: nowrap; }
+.b-rows { display: grid; border-top: 1px solid rgb(0 0 0 / .08); }
+.b-row {
+  display: grid; grid-template-columns: 26px minmax(0, 1fr) 70px; align-items: center;
+  gap: 8px; padding: 7px 0; border-bottom: 1px solid rgb(0 0 0 / .08); font-size: 13px;
+}
+.b-row__idx { font-family: var(--font-mono); color: #6a6a6a; }
+.b-row b { display: block; font-weight: 500; color: #0a0a0a; }
+.b-row small { color: #6a6a6a; font-size: 13px; }
+.b-chip { justify-self: end; display: inline-flex; align-items: center; height: 22px; padding: 0 7px; border-radius: var(--r-sm); font-size: 13px; font-family: var(--font-mono); background: #eeeeee; color: #0a0a0a; white-space: nowrap; }
+.b-chip--tr { background: #e8f3ec; color: #1f6b3a; }
+
+.b-note {
+  background: #ffffff; color: #0a0a0a; border-radius: var(--r-md); padding: 12px 14px;
+  font: 400 13px/1.4 var(--font-text); text-align: left;
+  box-shadow: 0 0 0 1px rgb(0 0 0 / .08), 0 18px 44px -20px rgb(0 0 0 / .42);
+}
+.b-note__head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 4px; }
+.b-note__head strong { font-size: 14px; font-weight: 500; }
+.b-note__line { display: flex; align-items: center; gap: 10px; padding: 6px 0; border-top: 1px solid rgb(0 0 0 / .07); color: #3d3d3d; }
+.b-note__line:first-of-type { border-top: 0; }
+.b-note__line i { width: 18px; height: 18px; border-radius: 50%; flex: none; display: grid; place-items: center; background: #e8f3ec; color: #1f6b3a; font-style: normal; font-size: 13px; font-weight: 600; }
+.b-note__line b { font-weight: 500; color: #0a0a0a; }
+
+/* Section 2: Interactive Daily Briefing Reader */
+.digest-panel {
+  display: block; height: auto; min-height: 0; padding: 0; overflow: visible;
+  background: var(--bg); border: 1px solid var(--line); border-radius: var(--r-lg);
+}
+.digest-top {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: var(--s-3); padding: var(--s-3) var(--s-4);
+  background: var(--bg); border-bottom: 1px solid var(--line);
+}
+.edition-group { display: flex; flex-wrap: wrap; gap: 8px; }
+.edition-btn {
+  min-height: 44px; padding: 0 var(--s-4); border: 1px solid var(--line);
+  border-radius: var(--r-sm); background: var(--bg); color: var(--ink);
+  font: 500 14px/1 var(--font-mono); cursor: pointer;
+}
+.edition-btn.is-active {
+  background: var(--ink); color: var(--bg); border-color: var(--ink);
+}
+.digest-status {
+  display: flex; align-items: center; gap: var(--s-3); flex-wrap: wrap;
+}
+.digest-signal { display: inline-flex; align-items: center; gap: 8px; font: 400 13px/1.2 var(--font-mono); color: var(--muted); }
+.digest-spark { display: inline-flex; align-items: center; height: 28px; }
+.refresh-btn {
+  min-height: 44px; padding: 0 var(--s-4); border: 1px solid var(--line);
+  border-radius: var(--r-sm); background: var(--bg); color: var(--ink);
+  font: 500 14px/1 var(--font-text); cursor: pointer;
+}
+.digest-tabs {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px; padding: 8px var(--s-4);
+  border-bottom: 1px solid var(--line); background: var(--bg);
+}
+.digest-tab {
+  min-height: 44px; padding: var(--s-2) var(--s-3); border: 1px solid var(--line);
+  border-radius: var(--r-sm); background: var(--bg); color: var(--muted);
+  font: 500 15px/1.2 var(--font-text); cursor: pointer;
+  display: flex; align-items: center; justify-content: center; gap: var(--s-2);
+}
+.digest-tab.is-active {
+  color: var(--ink); border-color: var(--accent);
+  background: color-mix(in oklab, var(--accent) 8%, var(--bg));
+}
+.digest-tab__count {
+  font: 500 13px/1 var(--font-mono); padding: 2px 6px; border-radius: var(--r-sm);
+  background: var(--surface); color: var(--ink);
+}
+.digest-subbar {
+  padding: var(--s-2) var(--s-4); border-bottom: 1px solid var(--line);
+  font-size: 14px; color: var(--muted); background: var(--bg);
+}
+.brief-list { list-style: none; margin: 0; padding: 0; }
+.brief-row { border-bottom: 1px solid var(--line); }
+.brief-row:last-child { border-bottom: 0; }
+.brief-item {
+  width: 100%; min-height: 70px; padding: var(--s-3) var(--s-4);
+  border: 0; background: transparent; color: var(--ink); text-align: left;
+  display: grid; grid-template-columns: 32px minmax(0, 1fr) auto; align-items: center;
+  gap: var(--s-3); cursor: pointer;
+}
+.brief-item:hover { background: var(--surface); }
+.brief-rank { font: 500 15px/1 var(--font-mono); color: var(--accent); }
+.brief-main { display: grid; gap: 3px; min-width: 0; }
+.brief-title { font: 500 16px/1.35 var(--font-text); color: var(--ink); }
+.brief-meta {
+  display: flex; flex-wrap: wrap; align-items: center; gap: var(--s-3);
+  font-size: 13px; color: var(--muted); font-family: var(--font-mono);
+}
+.brief-tag {
+  display: inline-flex; align-items: center; padding: 1px 6px; border-radius: var(--r-sm);
+  background: var(--surface); color: var(--ink); font-size: 13px;
+}
+.brief-tag--tr { background: #e8f3ec; color: #1f6b3a; }
+.brief-heat { color: var(--ink); font-weight: 500; }
+.brief-cue {
+  font: 500 13px/1 var(--font-text); color: var(--accent);
+  padding: 6px 10px; border: 1px solid var(--line); border-radius: var(--r-sm);
+  background: var(--bg); white-space: nowrap;
+}
+
+/* Floating Summary Modal (<dialog>) */
+.brief-modal {
+  width: min(640px, calc(100% - 24px)); max-height: 88svh;
+  margin: auto; padding: 0; border: 1px solid var(--line); border-radius: var(--r-lg);
+  background: var(--bg); color: var(--ink); overflow: hidden;
+  box-shadow: 0 24px 64px -16px rgb(0 0 0 / .45);
+}
+.brief-modal::backdrop { background: rgb(10 10 10 / .56); }
+.brief-modal__head {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--s-3);
+  padding: var(--s-4) var(--s-5); background: var(--surface); border-bottom: 1px solid var(--line);
+}
+.brief-modal__kicker { display: flex; align-items: center; gap: var(--s-3); font: 500 13px/1 var(--font-mono); color: var(--ink); }
+.brief-modal__rank { color: var(--accent); }
+.brief-modal__close {
+  min-width: 44px; min-height: 44px; padding: 0 var(--s-3); border: 1px solid var(--line);
+  border-radius: var(--r-sm); background: var(--bg); color: var(--ink);
+  font: 500 14px/1 var(--font-text); cursor: pointer;
+}
+.brief-modal__body {
+  padding: var(--s-5); overflow-y: auto; max-height: calc(88svh - 140px);
+  display: grid; gap: var(--s-4);
+}
+.brief-modal__title { margin: 0; font: 500 22px/1.35 var(--font-display); letter-spacing: -0.02em; color: var(--ink); }
+.brief-modal__orig {
+  padding: var(--s-3) var(--s-4); background: var(--surface); border-left: 2px solid var(--accent);
+  border-radius: var(--r-sm); font-size: 14px; color: var(--muted);
+}
+.brief-modal__orig strong { display: block; font-size: 13px; color: var(--ink); margin-bottom: 4px; font-weight: 500; }
+.brief-modal__meta { margin: 0; font: 400 13px/1.4 var(--font-mono); color: var(--muted); }
+.brief-modal__block h4 { margin: 0 0 var(--s-2); font: 500 14px/1.2 var(--font-text); color: var(--accent); }
+.brief-modal__list { margin: 0; padding-left: 20px; display: grid; gap: var(--s-2); font-size: 16px; line-height: 1.6; color: var(--ink); }
+.brief-modal__impact { margin: 0; font-size: 16px; line-height: 1.6; color: var(--ink); }
+.brief-modal__metrics { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s-3); }
+.modal-metric {
+  padding: var(--s-3); background: var(--surface); border: 1px solid var(--line);
+  border-radius: var(--r-sm); display: grid; gap: 4px;
+}
+.modal-metric span { font-size: 13px; color: var(--muted); }
+.modal-metric b { font: 500 16px/1.2 var(--font-mono); color: var(--ink); }
+.brief-modal__foot {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--s-3);
+  padding: var(--s-3) var(--s-5); border-top: 1px solid var(--line); background: var(--surface);
+}
+.modal-nav-btn {
+  min-height: 44px; padding: 0 var(--s-4); border: 1px solid var(--line);
+  border-radius: var(--r-sm); background: var(--bg); color: var(--ink);
+  font: 500 14px/1 var(--font-text); cursor: pointer;
+}
+.modal-nav-btn:disabled { opacity: .4; cursor: not-allowed; }
+
+/* Section 3: pinned-chapters UI snapshots */
+.ed-card {
+  width: 100%; max-width: 440px; background: #ffffff; color: #0a0a0a;
+  border: 1px solid rgb(0 0 0 / .09); border-radius: var(--r-md); padding: var(--s-5);
+  box-shadow: 0 18px 40px -22px rgb(0 0 0 / .35); display: grid; gap: var(--s-3);
+}
+.ed-card__top { display: flex; align-items: center; justify-content: space-between; gap: var(--s-2); font-family: var(--font-mono); font-size: 13px; }
+.ed-card__time { font-weight: 500; color: #1f6b3a; background: #e8f3ec; padding: 3px 8px; border-radius: var(--r-sm); }
+.ed-card__list { list-style: none; margin: 0; padding: 0; display: grid; border-top: 1px solid rgb(0 0 0 / .08); }
+.ed-card__list li {
+  display: flex; justify-content: space-between; gap: var(--s-3);
+  padding: 8px 0; border-bottom: 1px solid rgb(0 0 0 / .08); font-size: 14px; color: #0a0a0a;
+}
+.ed-card__list li span:last-child { font-family: var(--font-mono); color: #6a6a6a; font-size: 13px; white-space: nowrap; }
+
+/* Section 4: 3-card system overview */
+.open-cards .panel {
+  --p-h: 232px;
+  background:
+    radial-gradient(80% 70% at 20% 0%, color-mix(in oklab, var(--ground-surface) 80%, white), transparent 70%),
+    var(--ground-bg);
+}
+.open-cards .stage > .at-rise { --ax: 20px; --ay: 24px; --fit-max: 310px; }
+.open-cards > .card { grid-column: 1 / -1; }
+@media (min-width: 1024px) { .open-cards > .card { grid-column: auto / span 4; } }
+
+/* Section 5: FAQ split visual */
+#faq .faq { gap: var(--s-3); }
+#faq .faq__item { padding: var(--s-3) 0; }
+#faq .faq-panel {
+  --p-h: 440px; padding: var(--s-6);
+  background:
+    radial-gradient(80% 70% at 20% 0%, color-mix(in oklab, var(--ground-surface) 80%, white), transparent 70%),
+    var(--ground-bg);
+  display: flex; align-items: center; justify-content: center;
+}
+
+/* Footer CJK safe line-height & edge alignment */
+.close__word { line-height: 1.08; overflow: visible; }
+footer.closing .closing__links .nav__logo { margin-inline: 0; padding-inline: 0; }
+
+@media (max-width: 1279px) {
+  .b-win__body { grid-template-columns: 1fr; }
+  .b-side { display: none; }
+  .b-row:nth-of-type(n+4) { display: none; }
+}
+@media (min-width: 640px) and (max-width: 1023px) {
+  .open-cards > .card { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); grid-auto-rows: min-content; column-gap: var(--s-6); align-content: start; }
+  .open-cards > .card > :not(.panel) { grid-column: 1; }
+  .open-cards > .card > .panel { grid-column: 2; grid-row: 1 / span 4; --p-h: 196px; margin: calc(var(--c-gap) - var(--c-pad)) calc(var(--c-gap) - var(--c-pad)) calc(var(--c-gap) - var(--c-pad)) 0; border-radius: calc(var(--c-r) - var(--c-gap)); }
+  /* Fit pinned-chapters static rows cleanly inside 1 tablet screen (768x1024 & 820x1180) */
+  #schedule { height: 100svh; overflow: hidden; }
+  #schedule .mo-pc__text { gap: var(--s-4); }
+  #schedule .mo-pc__steps { gap: var(--s-3); }
+  #schedule .mo-pc__step { padding-top: var(--s-3); }
+  #schedule .mo-pc__visual.mo-pc__visual--lit { padding: var(--s-3); aspect-ratio: auto; }
+  #schedule .ed-card { padding: var(--s-3); gap: var(--s-2); }
+  #schedule .ed-card__list li { padding: 4px 0; font-size: 13px; }
+  #faq .faq-panel { --p-h: 220px; padding: var(--s-4); margin-top: var(--s-4); }
+}
+@media (max-width: 1023px) {
+  .hero__art > .ly-piece--note { left: var(--s-4); bottom: var(--s-4); width: 270px; }
+}
+@media (max-width: 639px) {
+  .b-row { grid-template-columns: 24px minmax(0, 1fr) 64px; }
+  .digest-top { padding: var(--s-2) var(--s-3); gap: 8px; }
+  .edition-group { width: 100%; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .edition-btn { padding: 0 4px; font-size: 13px; white-space: nowrap; }
+  .digest-status { width: 100%; justify-content: space-between; gap: 8px; }
+  .digest-spark { height: 22px; }
+  .refresh-btn { padding: 0 var(--s-3); font-size: 13px; }
+  .digest-tabs { padding: 8px var(--s-3); gap: 8px; }
+  .digest-tab { padding: var(--s-2) 4px; font-size: 13px; gap: 4px; }
+  .digest-subbar { padding: var(--s-2) var(--s-3); font-size: 13px; }
+  .brief-item { min-height: 58px; padding: var(--s-2) var(--s-3); grid-template-columns: 26px minmax(0, 1fr); }
+  .brief-title { font-size: 15px; line-height: 1.3; }
+  .brief-cue { display: none; }
+  .brief-modal { width: 100%; max-width: 100%; margin: auto 0 0; border-radius: var(--r-lg) var(--r-lg) 0 0; max-height: 90svh; }
+  .brief-modal__metrics { grid-template-columns: 1fr; }
+  #schedule .mo-pc__text { gap: var(--s-4); }
+  #schedule .mo-pc__steps { gap: var(--s-3); }
+  #schedule .mo-pc__visual.mo-pc__visual--lit { padding: var(--s-3); aspect-ratio: auto; }
+  #schedule .ed-card { padding: var(--s-3); gap: var(--s-2); }
+  #schedule .ed-card__list li { padding: 5px 0; font-size: 13px; }
+  .open-cards { gap: var(--s-3); }
+  .open-cards .panel { --p-h: 112px; }
+  .open-cards .stage > .at-rise { --ay-sm: 10px; }
+  .open-cards > .card > .panel { margin-top: var(--s-3); }
+  #faq .faq { gap: var(--s-2); }
+  #faq .faq__item { padding: var(--s-2) 0; }
+  #faq .faq-panel { --p-h: auto; padding: var(--s-3); margin-top: var(--s-3); }
+  #faq .ed-card { padding: var(--s-3); gap: var(--s-2); }
+  #faq .ed-card__list li { padding: 4px 0; font-size: 13px; }
+}
+</style>
+</head>
+<body>
+<!-- type: software
+     deal: hero collage, nav nav-centre, close close-word, footer footer-statement, rhythm space, buttons solid, mark initial, ground sage, effect fluted-glass, palette mint-pink-accounts, type geist, radius sharp
+     moments: pinned-chapters (#schedule) -->
+
+<header class="nav nav--centre">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="#top"><span class="mark mark--initial" aria-hidden="true">析</span>析訊誌</a>
+    <nav class="nav__links" aria-label="主要導覽">
+      <div class="nav__item">
+        <a class="nav__link" href="#digest">今日焦點 <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <div class="menu-col span-4">
+              <p class="t-label">三大訊息類別</p>
+              <a href="#tab-global" data-jump-cat="global">國外金融<span>美歐央行、匯債與外文編譯</span></a>
+              <a href="#tab-local" data-jump-cat="local">國內金融<span>台股籌碼、央行與金控法規</span></a>
+              <a href="#tab-tech" data-jump-cat="tech">科技情報<span>半導體、AI 架構與產業快訊</span></a>
+            </div>
+            <div class="menu-col span-4">
+              <p class="t-label">每日更新排程</p>
+              <a href="#sched-07">07:00 早報<span>美歐收盤與通勤前焦點</span></a>
+              <a href="#sched-12">12:00 午報<span>台股盤中與亞洲供應鏈</span></a>
+              <a href="#sched-21">21:00 晚報<span>歐股動向與美股盤前研判</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#schedule">更新排程</a></div>
+      <div class="nav__item"><a class="nav__link" href="#pipeline">摘要機制</a></div>
+      <div class="nav__item"><a class="nav__link" href="#faq">常見問題</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="#digest">查看今日摘要</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="開啟選單">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--collage" data-enter aria-labelledby="hero-h">
+    <div class="wrap">
+      <div class="hero-text grid hero__grid">
+        <div class="hero__text span-5">
+          <h1 id="hero-h">金融與科技每日重點摘要</h1>
+          <p class="hero__lead">每天 07:00、12:00 與 21:00 定時更新，自動彙整國外金融、國內金融與科技情報各 5 則高討論度訊息，外文即時翻譯為繁體中文。</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="#digest">查看今日摘要<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+            <a class="btn btn--secondary" href="#schedule">了解更新排程</a>
+          </div>
+          <p class="hero__proof" id="hero-edition-status">每日 07:00、12:00、21:00 自動更新，每期精選 15 則重點。</p>
+        </div>
+        <div class="hero__art span-6 start-7" data-fx="fluted-glass" data-fx-seed="14" role="img" aria-label="析訊誌行動與桌面摘要介面預覽，呈現國外金融前五則外文編譯列表與定時更新狀態">
+          <div class="ly-piece ly-piece--main b-win" aria-hidden="true">
+            <div class="b-win__bar"><span class="b-win__dots"><i></i><i></i><i></i></span><span>析訊誌 · 21:00 晚報</span></div>
+            <div class="b-win__body">
+              <div class="b-side">
+                <span class="is-on">國外金融 · 5</span>
+                <span>國內金融 · 5</span>
+                <span>科技情報 · 5</span>
+                <span class="b-side__label">更新時段</span>
+                <span>07:00 早報</span>
+                <span>12:00 午報</span>
+                <span class="is-on">21:00 晚報</span>
+              </div>
+              <div class="b-main">
+                <div class="b-main__head"><strong>國外金融 Top 5</strong><span class="b-pill">EN → 繁中</span></div>
+                <div class="b-rows">
+                  <div class="b-row"><span class="b-row__idx">01</span><div><b>美失業金降至 21.3 萬</b><small>Bloomberg · 熱度 98</small></div><span class="b-chip b-chip--tr">已譯繁中</span></div>
+                  <div class="b-row"><span class="b-row__idx">02</span><div><b>ASML 漲逾 2.3% 領漲歐股</b><small>Reuters · 熱度 94</small></div><span class="b-chip b-chip--tr">已譯繁中</span></div>
+                  <div class="b-row"><span class="b-row__idx">03</span><div><b>美軟體財報超預期倍增</b><small>WSJ · 熱度 92</small></div><span class="b-chip b-chip--tr">已譯繁中</span></div>
+                  <div class="b-row"><span class="b-row__idx">04</span><div><b>英央行強調漸進降息</b><small>FT · 熱度 87</small></div><span class="b-chip b-chip--tr">已譯繁中</span></div>
+                  <div class="b-row"><span class="b-row__idx">05</span><div><b>比特幣 ETF 淨流入 6.2 億</b><small>CoinDesk · 熱度 85</small></div><span class="b-chip b-chip--tr">已譯繁中</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="ly-piece ly-piece--note b-note" aria-hidden="true" data-ly-steps="700">
+            <div class="b-note__head"><strong>自動更新排程</strong><span class="b-pill" data-step data-step-at="4">已同步</span></div>
+            <div class="b-note__line" data-step><i>1</i><span>每日 <b>07:00、12:00、21:00</b> 更新</span></div>
+            <div class="b-note__line" data-step><i>2</i><span>三大類別各篩選 <b>5 則高熱度</b></span></div>
+            <div class="b-note__line" data-step><i>3</i><span>外文原訊同步編譯為 <b>繁體中文</b></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="digest" aria-labelledby="digest-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="digest-h">今日重點訊息摘要。<span class="muted">點擊任一標題開啟繁中浮動視窗。</span></h2>
+      </div>
+      <div class="panel digest-panel">
+        <div class="digest-top">
+          <div class="edition-group" role="group" aria-label="選擇更新時段">
+            <button type="button" class="edition-btn" data-edition-btn="07" aria-pressed="false">07:00 早報</button>
+            <button type="button" class="edition-btn" data-edition-btn="12" aria-pressed="false">12:00 午報</button>
+            <button type="button" class="edition-btn is-active" data-edition-btn="21" aria-pressed="true">21:00 晚報</button>
+          </div>
+          <div class="digest-status">
+            <span class="digest-spark" role="img" aria-label="今日五則焦點討論熱度柱狀圖">
+              <svg width="84" height="24" viewBox="0 0 84 24" aria-hidden="true">
+                <rect x="0" y="2" width="12" height="22" rx="1" fill="#1f6b3a"/>
+                <rect x="18" y="5" width="12" height="19" rx="1" fill="#1f6b3a" opacity=".82"/>
+                <rect x="36" y="7" width="12" height="17" rx="1" fill="#1f6b3a" opacity=".68"/>
+                <rect x="54" y="10" width="12" height="14" rx="1" fill="#1f6b3a" opacity=".52"/>
+                <rect x="72" y="12" width="12" height="12" rx="1" fill="#1f6b3a" opacity=".38"/>
+              </svg>
+            </span>
+            <span class="digest-signal">
+              <svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><circle cx="5" cy="5" r="4" fill="#1f6b3a"/></svg>
+              <span id="toolbar-countdown">下次更新 07:00</span>
+            </span>
+            <button type="button" class="refresh-btn" id="brief-refresh-btn">檢查排程更新</button>
+          </div>
+        </div>
+        <div class="digest-tabs" role="tablist" aria-label="訊息類別">
+          <button type="button" id="tab-global" class="digest-tab is-active" role="tab" aria-selected="true" data-cat-tab="global">國外金融 <span class="digest-tab__count">5</span></button>
+          <button type="button" id="tab-local" class="digest-tab" role="tab" aria-selected="false" data-cat-tab="local">國內金融 <span class="digest-tab__count">5</span></button>
+          <button type="button" id="tab-tech" class="digest-tab" role="tab" aria-selected="false" data-cat-tab="tech">科技情報 <span class="digest-tab__count">5</span></button>
+        </div>
+        <div class="digest-subbar" id="brief-cat-desc">21:00 晚報 · 美歐央行政策、匯債動向與全球市場焦點（外文自動翻譯為繁體中文）</div>
+        <ol class="brief-list" id="brief-list">
+          <li class="brief-row"><button type="button" class="brief-item" data-open-idx="0"><span class="brief-rank">01</span><span class="brief-main"><span class="brief-title">美國初領失業金人數降至 21.3 萬人低於預期，美股期指盤前溫和走揚</span><span class="brief-meta"><span>Bloomberg</span><span>20:42</span><span class="brief-tag brief-tag--tr">EN → 繁中</span><span class="brief-heat">熱度 98</span></span></span><span class="brief-cue" aria-hidden="true">摘要</span></button></li>
+          <li class="brief-row"><button type="button" class="brief-item" data-open-idx="1"><span class="brief-rank">02</span><span class="brief-main"><span class="brief-title">歐股盤中由科技與醫療保健領漲，ASML 訂單能見度獲券商上修帶動漲逾 2.3%</span><span class="brief-meta"><span>Reuters</span><span>20:20</span><span class="brief-tag brief-tag--tr">EN → 繁中</span><span class="brief-heat">熱度 94</span></span></span><span class="brief-cue" aria-hidden="true">摘要</span></button></li>
+          <li class="brief-row"><button type="button" class="brief-item" data-open-idx="2"><span class="brief-rank">03</span><span class="brief-main"><span class="brief-title">美國主要雲端與軟體巨頭盤前財報展望亮眼，企業 AI 訂閱年經常性收入倍增</span><span class="brief-meta"><span>Wall Street Journal</span><span>19:55</span><span class="brief-tag brief-tag--tr">EN → 繁中</span><span class="brief-heat">熱度 92</span></span></span><span class="brief-cue" aria-hidden="true">摘要</span></button></li>
+          <li class="brief-row"><button type="button" class="brief-item" data-open-idx="3"><span class="brief-rank">04</span><span class="brief-main"><span class="brief-title">英國央行副總裁強調漸進降息原則，英鎊兌美元回升至 1.268 水準</span><span class="brief-meta"><span>Financial Times</span><span>19:30</span><span class="brief-tag brief-tag--tr">EN → 繁中</span><span class="brief-heat">熱度 87</span></span></span><span class="brief-cue" aria-hidden="true">摘要</span></button></li>
+          <li class="brief-row"><button type="button" class="brief-item" data-open-idx="4"><span class="brief-rank">05</span><span class="brief-main"><span class="brief-title">比特幣現貨 ETF 單日淨流入重返 6.2 億美元，機構衍生品未平倉量創高</span><span class="brief-meta"><span>CoinDesk</span><span>19:05</span><span class="brief-tag brief-tag--tr">EN → 繁中</span><span class="brief-heat">熱度 85</span></span></span><span class="brief-cue" aria-hidden="true">摘要</span></button></li>
+        </ol>
+      </div>
+
+      <dialog id="brief-modal" class="brief-modal" aria-labelledby="modal-title">
+        <div class="brief-modal__head">
+          <div class="brief-modal__kicker">
+            <span data-m-cat>國外金融 · 21:00 晚報</span>
+            <span class="brief-modal__rank" data-m-rank>TOP 01 / 05</span>
+          </div>
+          <button type="button" class="brief-modal__close" data-m-close aria-label="關閉摘要視窗">關閉</button>
+        </div>
+        <div class="brief-modal__body">
+          <h3 class="brief-modal__title" id="modal-title" data-m-title></h3>
+          <div class="brief-modal__orig" data-m-orig-wrap hidden>
+            <strong>外文原文標題（已翻譯為繁體中文）</strong>
+            <span data-m-orig></span>
+          </div>
+          <p class="brief-modal__meta" data-m-meta></p>
+          <div class="brief-modal__block">
+            <h4>重點摘要</h4>
+            <ul class="brief-modal__list" data-m-summary></ul>
+          </div>
+          <div class="brief-modal__block">
+            <h4>市場與產業影響</h4>
+            <p class="brief-modal__impact" data-m-impact></p>
+          </div>
+          <div class="brief-modal__metrics" data-m-metrics></div>
+        </div>
+        <div class="brief-modal__foot">
+          <button type="button" class="modal-nav-btn" data-m-prev>上一則</button>
+          <button type="button" class="modal-nav-btn" data-m-next>下一則</button>
+        </div>
+      </dialog>
+    </div>
+  </section>
+
+  <section class="section" id="schedule" style="--h: 2" data-moment="pinned-chapters" aria-labelledby="schedule-h">
+    <div class="wrap mo-pc__grid">
+      <div class="mo-pc__text">
+        <h2 id="schedule-h">每日三次自動更新排程</h2>
+        <ol class="mo-pc__steps">
+          <li class="mo-pc__step" id="sched-07">
+            <h3>07:00 早報：美歐收盤與盤前焦點</h3>
+            <p>彙整隔夜美股、美債殖利率與矽谷深夜發布，通勤前 3 分鐘讀完 15 則重點。</p>
+            <figure class="mo-pc__visual mo-pc__visual--lit" role="img" aria-label="07:00 早報更新清單預覽">
+              <div class="ed-card" aria-hidden="true">
+                <div class="ed-card__top"><span class="ed-card__time">07:00 早報</span><span>15 則已整理</span></div>
+                <ul class="ed-card__list">
+                  <li><span>聯準會會議紀要與美債殖利率</span><span>EN → 繁中</span></li>
+                  <li><span>央行 10 月 M1B 與劃撥餘額</span><span>國內金融</span></li>
+                  <li><span>NVIDIA 新世代機櫃推論能效</span><span>EN → 繁中</span></li>
+                </ul>
+              </div>
+            </figure>
+          </li>
+          <li class="mo-pc__step" id="sched-12">
+            <h3>12:00 午報：台股盤中與亞洲科技鏈</h3>
+            <p>整理台股午盤主流族群、新台幣走勢與亞洲供應鏈法說重點，午休即時掌握。</p>
+            <figure class="mo-pc__visual mo-pc__visual--lit" role="img" aria-label="12:00 午報更新清單預覽">
+              <div class="ed-card" aria-hidden="true">
+                <div class="ed-card__top"><span class="ed-card__time">12:00 午報</span><span>15 則已整理</span></div>
+                <ul class="ed-card__list">
+                  <li><span>日經回檔與韓股半導體撐盤</span><span>EN → 繁中</span></li>
+                  <li><span>矽光子與液冷散熱午盤走強</span><span>國內金融</span></li>
+                  <li><span>聯發科旗艦端側 AI 平台發布</span><span>科技情報</span></li>
+                </ul>
+              </div>
+            </figure>
+          </li>
+          <li class="mo-pc__step" id="sched-21">
+            <h3>21:00 晚報：歐股動向與美股盤前研判</h3>
+            <p>統整台股三大法人籌碼、歐股盤中變化與美股盤前財報數據，睡前完成當日複盤。</p>
+            <figure class="mo-pc__visual mo-pc__visual--lit" role="img" aria-label="21:00 晚報更新清單預覽">
+              <div class="ed-card" aria-hidden="true">
+                <div class="ed-card__top"><span class="ed-card__time">21:00 晚報</span><span>15 則已整理</span></div>
+                <ul class="ed-card__list">
+                  <li><span>美初領失業金與那指期貨走揚</span><span>EN → 繁中</span></li>
+                  <li><span>三大法人買超台股 142 億元</span><span>國內金融</span></li>
+                  <li><span>OpenAI 與博通自研晶片進展</span><span>EN → 繁中</span></li>
+                </ul>
+              </div>
+            </figure>
+          </li>
+        </ol>
+      </div>
+      <div class="mo-pc__visuals frame"></div>
+    </div>
+  </section>
+
+  <section class="section" id="pipeline" aria-labelledby="pipeline-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="pipeline-h">從原始快訊到繁中摘要。<span class="muted">三個固定步驟維持資訊密度。</span></h2>
+      </div>
+      <div class="grid open-cards">
+        <article class="card card--row">
+          <h3>依討論熱度篩選前五</h3>
+          <p>系統比對多方財經與科技來源，每個類別只保留影響力最高的 5 則事件。</p>
+          <div class="panel panel--inset" role="img" aria-label="熱度排序篩選卡片，顯示前五則保留名單">
+            <div class="stage"><div class="at-rise fit">
+              <div class="b-note" aria-hidden="true">
+                <div class="b-note__head"><strong>熱度排序指標</strong><span class="b-pill">Top 5</span></div>
+                <div class="b-note__line"><i>1</i><span>跨媒體引用權重 <b>50%</b></span></div>
+                <div class="b-note__line"><i>2</i><span>市場價格連動度 <b>30%</b></span></div>
+                <div class="b-note__line"><i>3</i><span>社群即時討論量 <b>20%</b></span></div>
+              </div>
+            </div></div>
+          </div>
+        </article>
+        <article class="card card--row">
+          <h3>外文原訊同步譯為繁中</h3>
+          <p>英文與日文新聞保留原文標題備查，內文統一以台灣財經與科技慣用語編譯。</p>
+          <div class="panel panel--inset" role="img" aria-label="外文即時編譯預覽，顯示英文原文與繁體中文譯文對照">
+            <div class="stage"><div class="at-rise fit">
+              <div class="b-note" aria-hidden="true">
+                <div class="b-note__head"><strong>語意編譯對照</strong><span class="b-pill">EN → 繁中</span></div>
+                <div class="b-note__line"><i>原</i><span>Fed Minutes Signal Cautious Path</span></div>
+                <div class="b-note__line"><i>譯</i><span><b>聯準會紀要顯示利率路徑謹慎</b></span></div>
+                <div class="b-note__line"><i>詞</i><span>統一轉換台灣金融專有名詞</span></div>
+              </div>
+            </div></div>
+          </div>
+        </article>
+        <article class="card card--row">
+          <h3>單手開啟浮動摘要視窗</h3>
+          <p>專為手機瀏覽器排版，點擊標題以浮動視窗呈現三點摘要與關鍵數據，讀完即關。</p>
+          <div class="panel panel--inset" role="img" aria-label="手機浮動視窗預覽，呈現三點重點與上下則切換鍵">
+            <div class="stage"><div class="at-rise fit">
+              <div class="b-note" aria-hidden="true">
+                <div class="b-note__head"><strong>行動浮窗閱讀</strong><span class="b-pill">44px 觸控</span></div>
+                <div class="b-note__line"><i>✓</i><span>三條列摘要 + <b>市場影響評估</b></span></div>
+                <div class="b-note__line"><i>✓</i><span>底部單指切換 <b>上一則 / 下一則</b></span></div>
+                <div class="b-note__line"><i>✓</i><span>保留外文原題方便快速查證</span></div>
+              </div>
+            </div></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faq-h">常見問題</h2>
+      </div>
+      <div class="grid grid--top">
+        <div class="faq span-6">
+          <div class="faq__item">
+            <h3>每天什麼時候更新內容？</h3>
+            <p>系統固定於每日 07:00（早報）、12:00（午報）與 21:00（晚報）更新一次，頁面會依目前時間自動顯示對應版次。</p>
+          </div>
+          <div class="faq__item">
+            <h3>外文金融與科技新聞如何翻譯？</h3>
+            <p>所有來自 Bloomberg、Reuters、Financial Times、TechCrunch 等外文來源皆翻譯為台灣繁體中文摘要，並於浮動視窗附上原文標題。</p>
+          </div>
+          <div class="faq__item">
+            <h3>每個類別為什麼固定只選 5 則？</h3>
+            <p>固定精選國外金融、國內金融與科技情報各 5 則，能控制單次閱讀量在 3 分鐘內，避免手機閱讀時產生資訊過載。</p>
+          </div>
+          <div class="faq__item">
+            <h3>可以回看當日稍早的版次嗎？</h3>
+            <p>可以。在摘要區上方直接點選 07:00 早報、12:00 午報或 21:00 晚報按鈕，即可即時切換三個時段的 15 則內容。</p>
+          </div>
+        </div>
+        <div class="panel faq-panel span-6 start-7" role="img" aria-label="析訊誌更新規格總覽，顯示每日三個更新時段與外文編譯規範">
+          <div class="ed-card" aria-hidden="true">
+            <div class="ed-card__top"><span class="ed-card__time">更新與編譯規格</span><span>UTC+8</span></div>
+            <ul class="ed-card__list">
+              <li><span>每日更新時段</span><span>07:00 / 12:00 / 21:00</span></li>
+              <li><span>每期總精選則數</span><span>3 類別 × 5 則 = 15 則</span></li>
+              <li><span>外文語系支援</span><span>EN / JP → 繁體中文</span></li>
+              <li><span>閱讀介面形式</span><span>手機底部浮動視窗</span></li>
+              <li><span>觸控目標規範</span><span>44px 以上單手操作</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing footer--statement" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--word">
+      <div class="section-head--split">
+        <div>
+          <h2 id="close-h">三分鐘讀完當日市場重點</h2>
+          <p class="t-lead">每天 07:00、12:00 與 21:00 更新，三大類別各 5 則繁中摘要。</p>
+        </div>
+        <a class="btn btn--primary" href="#digest">查看今日摘要<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <p class="close__word" aria-hidden="true">析訊誌</p>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-6 stack-4">
+          <a class="nav__logo" href="#top">析訊誌</a>
+          <p class="footer__lede">專為行動瀏覽打造的每日金融與科技重點摘要頁面。</p>
+        </div>
+        <div class="span-3 start-7 footer__col">
+          <h3>摘要分類</h3>
+          <ul>
+            <li><a href="#tab-global" data-jump-cat="global">國外金融</a></li>
+            <li><a href="#tab-local" data-jump-cat="local">國內金融</a></li>
+            <li><a href="#tab-tech" data-jump-cat="tech">科技情報</a></li>
+          </ul>
+        </div>
+        <div class="span-3 footer__col">
+          <h3>頁面導覽</h3>
+          <ul>
+            <li><a href="#schedule">更新排程</a></li>
+            <li><a href="#pipeline">摘要機制</a></li>
+            <li><a href="#faq">常見問題</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 析訊誌</span>
+        <div class="socials"></div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<script src="briefing.js" defer></script>
+</body>
+</html>
